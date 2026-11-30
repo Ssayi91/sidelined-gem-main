@@ -22,9 +22,13 @@ const RELATED_QUERY = `*[_type == "blogPost" && slug.current != $slug && publish
   featuredImage { asset->{ url } }
 }`;
 
-export default async function BlogPostPage({ params }: { params: { slug: string } }) {
-  const post = await client.fetch(POST_QUERY, { slug: params.slug });
-  const related = await client.fetch(RELATED_QUERY, { slug: params.slug });
+// FIX 1: params is now a Promise in Next.js 15/16
+export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {
+  // FIX 2: Await the params to get the slug
+  const { slug } = await params;
+
+  const post = await client.fetch(POST_QUERY, { slug });
+  const related = await client.fetch(RELATED_QUERY, { slug });
 
   if (!post) {
     return (
