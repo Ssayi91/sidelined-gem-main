@@ -30,7 +30,7 @@ export default function ContactPage() {
           </h1>
           <div className="mt-6 h-1 w-32 bg-orange"></div>
           <p className="mt-6 font-sans text-lg text-charcoal/80 leading-relaxed max-w-2xl">
-            This platform is built for conversation. Whether you're a researcher, advocate, artist, or ally, your voice matters here. Should we create a different email address dedicated to the blog? Let's shape it together.
+            This platform is built for conversation. Whether you're a researcher, advocate, artist, or ally, your voice matters here. Let's shape the future of linguistic human rights together.
           </p>
         </div>
         {/* Doodle Accents */}
@@ -47,7 +47,7 @@ export default function ContactPage() {
             className="group relative bg-cream border-2 border-charcoal p-8 hover:border-lime transition-colors duration-300"
           >
             <h3 className="font-serif text-2xl text-charcoal mb-2">Email</h3>
-            <p className="font-sans text-charcoal/70 group-hover:text-lime transition-colors">info@thesidelinedgem.org</p>
+            <p className="font-sans text-charcoal/70 group-hover:text-lime transition-colors break-all">info@thesidelinedgem.org</p>
             <DoodleLine className="absolute top-4 right-4 w-12 h-6 text-charcoal/20" />
           </a>
 
@@ -71,104 +71,74 @@ export default function ContactPage() {
         </div>
       </section>
 
-      {/* 3. COMMUNITY & SOCIALS */}
+      {/* 3. WAYS TO COLLABORATE (Replaces Socials/Donate to avoid footer clash) */}
       <section className="border-t-2 border-charcoal bg-cream-dark py-16 px-6 md:px-12 lg:px-24">
-        <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12">
-          {/* Social Links */}
-          <div>
-            <h2 className="font-serif text-3xl text-charcoal mb-6">
-              Follow the <span className="text-lime">Journey</span>
-            </h2>
-            <p className="font-sans text-charcoal/70 mb-6">
-              Watch interviews, read reflections, and join the conversation across platforms.
-            </p>
-            <div className="flex flex-wrap gap-3">
-              {[
-                { name: "YouTube", url: "#" },
-                { name: "LinkedIn", url: "#" },
-                { name: "Twitter/X", url: "#" },
-                { name: "Instagram", url: "#" },
-                { name: "WhatsApp Community", url: "#" },
-              ].map((social) => (
-                <a
-                  key={social.name}
-                  href={social.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group px-4 py-2 border-2 border-charcoal bg-cream text-charcoal text-xs uppercase tracking-widest hover:border-lime hover:text-lime transition-colors"
-                >
-                  {social.name} <span className="ml-1 text-[10px] text-charcoal/40 group-hover:text-lime/40">↗</span>
-                </a>
-              ))}
-            </div>
-          </div>
-
-          {/* Newsletter */}
-          <div>
-            <h2 className="font-serif text-3xl text-charcoal mb-6">
-              Stay in the <span className="text-orange">Loop</span>
-            </h2>
-            <p className="font-sans text-charcoal/70 mb-4">
-              Receive monthly reflections, research updates, and event invitations directly to your inbox.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-3">
-              <input
-                type="email"
-                placeholder="Your email address"
-                className="flex-grow px-4 py-3 bg-cream border-2 border-charcoal font-sans text-sm placeholder:text-charcoal-muted focus:outline-none focus:border-lime transition-colors"
-              />
-              <button className="px-6 py-3 bg-orange text-cream text-xs uppercase tracking-widest hover:bg-charcoal transition-colors">
-                Subscribe
-              </button>
-            </div>
-            <p className="font-sans text-[10px] text-charcoal-muted mt-2">
-              No spam. Unsubscribe anytime. Powered by your inbox, not algorithms.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* 4. SUPPORT / DONATE (Text-Only, Transparent) */}
-      <section className="py-16 px-6 md:px-12 lg:px-24">
-        <div className="max-w-4xl mx-auto text-center">
-          <h2 className="font-serif text-3xl text-charcoal mb-4">
-            Support This <span className="text-lime">Work</span>
+        <div className="max-w-6xl mx-auto">
+          <h2 className="font-serif text-3xl text-charcoal mb-10 text-center">
+            Ways to <span className="text-lime">Engage</span>
           </h2>
-          <p className="font-sans text-charcoal/70 mb-8 max-w-2xl mx-auto">
-            This platform is a labor of love, research, and advocacy. Your contributions help sustain accessibility features, amplify African scholarship, and keep these stories alive.
-          </p>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-3xl mx-auto">
-            {/* M-Pesa */}
-            <div className="p-6 border-2 border-charcoal bg-cream-dark hover:border-lime transition-colors">
-              <p className="font-sans text-xs uppercase tracking-widest text-charcoal-muted mb-2">M-Pesa Paybill</p>
-              <p className="font-mono text-xl text-charcoal font-medium">123456</p>
-              <p className="font-sans text-xs text-charcoal/60 mt-1">Account: <span className="font-mono">SIDELINEDGEM</span></p>
+          
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {/* Research & Academia */}
+            <div className="bg-cream border-2 border-charcoal p-6 hover:border-lime transition-colors duration-300 flex flex-col">
+              <div className="w-10 h-10 border-2 border-orange flex items-center justify-center mb-4">
+                <span className="font-serif text-xl text-orange">01</span>
+              </div>
+              <h3 className="font-serif text-xl text-charcoal mb-3">Research & Academia</h3>
+              <p className="font-sans text-sm text-charcoal/70 leading-relaxed mb-4 flex-grow">
+                Co-authoring papers, peer reviews, or exploring partnerships within the AFRIAK fellowship and indigenous knowledge systems.
+              </p>
+              <a href="mailto:info@thesidelinedgem.org?subject=Research%20Collaboration" className="text-xs uppercase tracking-widest text-lime hover:text-orange transition-colors">
+                Inquire →
+              </a>
             </div>
-            {/* Bank */}
-            <div className="p-6 border-2 border-charcoal bg-cream-dark hover:border-lime transition-colors">
-              <p className="font-sans text-xs uppercase tracking-widest text-charcoal-muted mb-2">Bank Transfer</p>
-              <p className="font-sans text-sm text-charcoal">Equity Bank • Acc: 1234567890</p>
-              <p className="font-sans text-xs text-charcoal/60 mt-1">Name: Aminah N'kadziri Idd</p>
+
+            {/* Speaking & Advocacy */}
+            <div className="bg-cream border-2 border-charcoal p-6 hover:border-lime transition-colors duration-300 flex flex-col">
+              <div className="w-10 h-10 border-2 border-orange flex items-center justify-center mb-4">
+                <span className="font-serif text-xl text-orange">02</span>
+              </div>
+              <h3 className="font-serif text-xl text-charcoal mb-3">Speaking & Advocacy</h3>
+              <p className="font-sans text-sm text-charcoal/70 leading-relaxed mb-4 flex-grow">
+                Keynotes, panel discussions, KSL Bill advocacy, and workshops on disability inclusion and linguistic human rights.
+              </p>
+              <a href="mailto:info@thesidelinedgem.org?subject=Speaking%20Inquiry" className="text-xs uppercase tracking-widest text-lime hover:text-orange transition-colors">
+                Invite Dziri →
+              </a>
+            </div>
+
+            {/* Media & Press */}
+            <div className="bg-cream border-2 border-charcoal p-6 hover:border-lime transition-colors duration-300 flex flex-col">
+              <div className="w-10 h-10 border-2 border-orange flex items-center justify-center mb-4">
+                <span className="font-serif text-xl text-orange">03</span>
+              </div>
+              <h3 className="font-serif text-xl text-charcoal mb-3">Media & Press</h3>
+              <p className="font-sans text-sm text-charcoal/70 leading-relaxed mb-4 flex-grow">
+                Interviews, podcast features, documentary collaborations, and press inquiries regarding CODA identity and Deaf culture.
+              </p>
+              <a href="mailto:info@thesidelinedgem.org?subject=Media%20Inquiry" className="text-xs uppercase tracking-widest text-lime hover:text-orange transition-colors">
+                Request Interview →
+              </a>
             </div>
           </div>
-          <p className="font-sans text-[10px] text-charcoal-muted mt-6 italic">
-            Funds support research, accessibility, and platform maintenance. No third-party fees. 100% direct.
-          </p>
         </div>
       </section>
 
-      {/* 5. COLLABORATION CTA */}
-      <section className="border-t-2 border-charcoal bg-cream py-16 px-6 md:px-12 lg:px-24">
-        <div className="max-w-4xl mx-auto text-center">
-          <h2 className="font-serif text-3xl text-charcoal mb-4">
+      {/* 4. FINAL COLLABORATION CTA */}
+      <section className="py-20 px-6 md:px-12 lg:px-24">
+        <div className="max-w-4xl mx-auto text-center border-2 border-dashed border-charcoal/30 p-10 md:p-16 relative">
+          <DoodleCircle className="absolute -top-6 -left-6 w-12 h-12 text-lime/40" />
+          <DoodleArrow className="absolute -bottom-6 -right-6 w-16 h-16 text-orange/40" />
+          
+          <h2 className="font-serif text-3xl md:text-4xl text-charcoal mb-4">
             Let's <span className="text-orange">Build Together</span>
           </h2>
-          <p className="font-sans text-charcoal/70 mb-8 max-w-2xl mx-auto">
+          <p className="font-sans text-charcoal/70 mb-8 max-w-2xl mx-auto leading-relaxed">
             Research collaborations, artistic partnerships, advocacy campaigns, or simply sharing this work with someone who needs to hear it. Every connection matters.
           </p>
           <a
-            href="mailto:info@thesidelinedgem.org?subject=Collaboration%20Inquiry"
-            className="inline-block px-8 py-4 border-2 border-charcoal text-charcoal text-sm uppercase tracking-widest hover:bg-charcoal hover:text-cream transition-colors"
+            href="mailto:info@thesidelinedgem.org?subject=General%20Inquiry"
+            className="inline-block px-8 py-4 bg-charcoal text-cream text-sm uppercase tracking-widest hover:bg-lime hover:text-charcoal transition-colors"
           >
             Start a Conversation
           </a>
