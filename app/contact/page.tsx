@@ -38,38 +38,6 @@ export default function ContactPage() {
         <DoodleCircle className="absolute bottom-10 left-20 w-32 h-32 text-orange/30 hidden lg:block" />
       </header>
 
-      {/* 2. DIRECT CONTACT: Editorial Cards */}
-      <section className="max-w-6xl mx-auto px-6 md:px-12 lg:px-24 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          {/* Email */}
-          <a 
-            href="mailto:info@thesidelinedgem.org" 
-            className="group relative bg-cream border-2 border-charcoal p-8 hover:border-lime transition-colors duration-300"
-          >
-            <h3 className="font-serif text-2xl text-charcoal mb-2">Email</h3>
-            <p className="font-sans text-charcoal/70 group-hover:text-lime transition-colors break-all"> idd.nka@gmail.com</p>
-            <DoodleLine className="absolute top-4 right-4 w-12 h-6 text-charcoal/20" />
-          </a>
-
-          {/* Phone */}
-          <a 
-            href="tel:+254715332313" 
-            className="group relative bg-cream border-2 border-charcoal p-8 hover:border-lime transition-colors duration-300"
-          >
-            <h3 className="font-serif text-2xl text-charcoal mb-2">Phone</h3>
-            <p className="font-sans text-charcoal/70 group-hover:text-lime transition-colors">+254 715 332 313</p>
-            <DoodleCircle className="absolute top-4 right-4 w-8 h-8 text-orange/30" />
-          </a>
-
-          {/* Location */}
-          <div className="group relative bg-cream border-2 border-charcoal p-8 hover:border-lime transition-colors duration-300">
-            <h3 className="font-serif text-2xl text-charcoal mb-2">Location</h3>
-            <p className="font-sans text-charcoal/70">Nairobi, Kenya</p>
-            <p className="font-sans text-xs text-charcoal-muted mt-2">Available for collaborations, field visits & speaking engagements</p>
-            <DoodleArrow className="absolute top-4 right-4 w-10 h-10 text-lime/30" />
-          </div>
-        </div>
-      </section>
 
       {/* 3. WAYS TO COLLABORATE (Replaces Socials/Donate to avoid footer clash) */}
       <section className="border-t-2 border-charcoal bg-cream-dark py-16 px-6 md:px-12 lg:px-24">
