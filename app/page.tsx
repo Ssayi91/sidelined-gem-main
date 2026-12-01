@@ -231,7 +231,7 @@ export default async function Home() {
       {/* Section Header with THEME COLORS */}
       <div className="mb-12">
         <h2 className="font-serif text-4xl md:text-5xl text-charcoal leading-tight">
-          Featured <span className="text-lime">Research</span>
+          Featured & Related <span className="text-lime">Research</span>
         </h2>
         <div className="mt-4 h-1 w-24 bg-orange"></div>
       </div>
