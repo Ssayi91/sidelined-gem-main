@@ -47,7 +47,7 @@ export default function ContactPage() {
             className="group relative bg-cream border-2 border-charcoal p-8 hover:border-lime transition-colors duration-300"
           >
             <h3 className="font-serif text-2xl text-charcoal mb-2">Email</h3>
-            <p className="font-sans text-charcoal/70 group-hover:text-lime transition-colors break-all">info@thesidelinedgem.org</p>
+            <p className="font-sans text-charcoal/70 group-hover:text-lime transition-colors break-all"> idd.nka@gmail.com</p>
             <DoodleLine className="absolute top-4 right-4 w-12 h-6 text-charcoal/20" />
           </a>
 
