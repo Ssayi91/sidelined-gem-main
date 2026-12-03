@@ -1,15 +1,9 @@
 import type { Metadata } from "next";
-import { Playfair_Display, Inter } from "next/font/google";
+import { Inter } from "next/font/google";
 import { headers } from "next/headers";
 import "./globals.css";
 import Navbar from "@/components/layout/navbar";
 import { Footer } from "@/components/layout/footer";
-
-const playfair = Playfair_Display({ 
-  subsets: ["latin"],
-  variable: "--font-playfair",
-  display: "swap",
-});
 
 const inter = Inter({ 
   subsets: ["latin"],
@@ -42,7 +36,7 @@ export default async function RootLayout({
   const isContact = pathname === "/contact";
 
   return (
-    <html lang="en" className={`${playfair.variable} ${inter.variable}`}>
+    <html lang="en" className={inter.variable}>
       <body className="bg-cream text-charcoal antialiased flex flex-col min-h-screen">
         <Navbar />
         <main className="flex-grow">{children}</main>
